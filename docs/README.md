@@ -4,17 +4,31 @@ This folder contains Calico/VPP technical documentation.
 This is this repository's counterpart of the documentation
 available at [https://docs.tigera.io](https://docs.tigera.io/calico/latest/reference/vpp/technical-details)
 
-It contains developer oriented documentation, details of VPP specific features:
+It contains documentation specific to VPP, feature behaviour,
+troubleshooting commands and tools.
 
-- [Interface configuration](config.md)
-- [Developer's getting started](developper_guide.md)
-- [Multinet feature documentation](multinet.md)
-- [Existing Calico cluster migration](migrate_to_calicovpp.md)
+## General feature documentation
+
+- [Installation](install)
+- [Configuration](config)
+- [BGP with CalicoVPP](bgp)
+- [The network model](network)
+- [Pods configuration](pods)
+- [Services](services)
+- [Policies](policies)
+- [Metrics](metrics)
+- [General troubleshooting](troubleshooting.md)
+
+## Developper and graduating (alpha, beta) features
+
+- [Developer documentation](dev)
+- [(alpha) Multinet feature documentation](multinet.md)
+
+## Additional resources and links
+
 - [External resources](events.md) like events and presentations
-- [Guide to upgrade calico](upgrading.md)
-- [A networking model deep dive](networkmodel.md)
 
-Additionally this repository contains :
+## Pod and usage examples
 
 - [A series of examples yamls](../test/yaml)
 - [A Simple VCL client and server example](../test/yaml/simple-vcl)
